@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run JavaFX App",
+      "request": "launch",
+      "mainClass": "App",
+      "vmArgs": "--module-path D:/javaFx/lib --add-modules javafx.controls,javafx.fxml",
+      "classPaths": ["bin"]
+    }
+  ]
+}
